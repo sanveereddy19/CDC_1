@@ -1,0 +1,141 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>Sanvee portfolio</title>
+<meta name="claude:search" content="Personal portfolio for Sanvee, a B.Tech CSE student at HITAM, class of 2025 to 2029. Shows Python, Java and cloud skills, an eight semester timeline, project slots and contact details.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=IBM+Plex+Sans:wght@400;500&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: one column; name and degree first, then an 8-semester track, skills, projects, contact */
+:root{--bg:#f2f5fa;--card:#fff;--fg:#111a33;--muted:#53607d;--line:#d3daea;--accent:#2547d0;--soft:#e2e8fb;
+--display:"Bricolage Grotesque",system-ui,sans-serif;--body:"IBM Plex Sans",system-ui,sans-serif;--mono:"IBM Plex Mono",ui-monospace,monospace}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1122;--card:#141b33;--fg:#e8ecf8;--muted:#9aa6c6;--line:#2a3458;--accent:#8ea4ff;--soft:#1f2950;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0c1122;--card:#141b33;--fg:#e8ecf8;--muted:#9aa6c6;--line:#2a3458;--accent:#8ea4ff;--soft:#1f2950;color-scheme:dark}
+body{background:var(--bg);color:var(--fg);font:16px/1.65 var(--body)}
+main{max-width:880px;margin:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:32px 48px}
+nav{display:flex;gap:20px;flex-wrap:wrap;font:14px var(--mono)}
+a{color:var(--accent)} a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+h1{font-size:clamp(4rem,19vw,10rem);font-weight:800;letter-spacing:-.04em;color:var(--accent)}
+h2{font-size:1.9rem;margin-bottom:18px}h3{font-size:1.2rem;margin-bottom:6px}
+header{padding-block:56px 24px}
+.lead{font-size:1.25rem;max-width:34ch;margin:16px 0 0}
+.meta{font:14px var(--mono);color:var(--muted)}
+section{padding-block:40px;border-top:1px solid var(--line)}
+p{max-width:65ch}
+.sems{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px 8px}
+.sems li{border-top:6px solid var(--line);padding-top:8px;font:13px var(--mono);color:var(--muted)}
+.sems li.done{border-color:var(--accent)}
+.sems li.now{border-color:var(--accent);color:var(--fg);font-weight:500;background:var(--soft);padding-inline:6px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);padding:20px;min-width:0}
+.card p{margin:0;color:var(--muted)}
+.card code{display:block;font:13px var(--mono);color:var(--accent);margin-bottom:10px}
+.slot{border-style:dashed;background:transparent}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:8px 20px;margin:0}
+dt{font:14px var(--mono);color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+footer{font:13px var(--mono);color:var(--muted);border-top:1px solid var(--line);padding-top:20px}
+form{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+label{display:grid;gap:4px;font:14px var(--mono);color:var(--muted);min-width:0}
+input,select,textarea{font:16px var(--body);color:var(--fg);background:var(--card);border:1px solid var(--line);padding:10px;width:100%;box-sizing:border-box}
+input:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.wide{grid-column:1/-1}
+button{font:500 16px var(--body);background:var(--accent);color:var(--bg);border:0;padding:12px 22px;cursor:pointer;justify-self:start}
+button:disabled{opacity:.55;cursor:default}
+#status{margin:0}
+#inbox ul{list-style:none;padding:0;display:grid;gap:12px}
+#inbox li{white-space:pre-line;overflow-wrap:anywhere}
+</style>
+<main>
+<nav aria-label="Sections"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a><a href="#join">Join my company</a></nav>
+<header>
+  <h1>Sanvee</h1>
+  <p class="lead">Computer Science student building with Python, Java and the cloud.</p>
+  <p class="meta">B.Tech CSE · HITAM, Hyderabad · 2025–2029</p>
+</header>
+
+<section id="about">
+  <h2>About me</h2>
+  <p>I am a Computer Science and Engineering student at Hyderabad Institute of Technology and Management (HITAM). I am growing my programming skills in Python and Java and learning how applications run on the cloud. I want to turn what I study into projects people can use.</p>
+  <ol class="sems" aria-label="Degree progress: semester 3 of 8">
+    <li class="done">Sem 1</li><li class="done">Sem 2</li><li class="now">Sem 3, now</li><li>Sem 4</li>
+    <li>Sem 5</li><li>Sem 6</li><li>Sem 7</li><li>Sem 8, 2029</li>
+  </ol>
+</section>
+
+<section id="skills">
+  <h2>Skills</h2>
+  <div class="grid">
+    <div class="card"><code>print("Python")</code><h3>Python</h3><p>Scripting, problem solving and automating small tasks.</p></div>
+    <div class="card"><code>System.out.println("Java");</code><h3>Java</h3><p>Object-oriented programming and data structures.</p></div>
+    <div class="card"><code>$ deploy --cloud</code><h3>Cloud</h3><p>Fundamentals of hosting, storage and deploying applications.</p></div>
+  </div>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <div class="grid">
+    <div class="card slot"><h3>Python project</h3><p>Coming soon. Add the name, what it does and a GitHub link.</p></div>
+    <div class="card slot"><h3>Java project</h3><p>Coming soon. Add the name, what it does and a GitHub link.</p></div>
+    <div class="card slot"><h3>Cloud project</h3><p>Coming soon. Add the name, what it does and a live link.</p></div>
+  </div>
+</section>
+
+<section id="contact">
+  <h2>Contact</h2>
+  <p>Open to internships, hackathons and student projects.</p>
+  <dl>
+    <dt>Email</dt><dd>sanditisanvee.reddy@gmail.com</dd>
+    <dt>GitHub</dt><dd><a href="https://github.com/sanveereddy19/CDC_1.git" target="_blank" rel="noopener">github.com/sanveereddy19/CDC_1</a></dd>
+    <dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/sanveereddy" target="_blank" rel="noopener">linkedin.com/in/sanveereddy</a></dd>
+  </dl>
+</section>
+<section id="join">
+  <h2>Join my company</h2>
+  <p>Register your interest below. Your details are saved privately for Sanvee and anyone Sanvee gives edit access to this page. Sending again replaces your earlier registration.</p>
+  <form id="reg">
+    <label for="name">Full name<input id="name" name="name" required maxlength="80" autocomplete="name"></label>
+    <label for="email">Email<input id="email" name="email" type="email" required maxlength="120" autocomplete="email"></label>
+    <label for="phone">Phone<input id="phone" name="phone" type="tel" maxlength="20" autocomplete="tel"></label>
+    <label for="college">College<input id="college" name="college" required maxlength="120"></label>
+    <label for="course">Branch and year<input id="course" name="course" required maxlength="60" placeholder="CSE, 2nd year"></label>
+    <label for="role">Interested in<select id="role" name="role" required><option value="">Choose one</option><option>Python development</option><option>Java development</option><option>Cloud</option><option>Design</option><option>Marketing</option></select></label>
+    <label for="why" class="wide">Why do you want to join?<textarea id="why" name="why" rows="4" required maxlength="1000"></textarea></label>
+    <p id="status" class="wide meta" role="status">Connecting the form…</p>
+    <button id="send" type="submit" disabled>Send registration</button>
+  </form>
+  <div id="inbox" hidden><h3>Registrations received</h3><p class="meta" id="count"></p><ul id="list"></ul></div>
+</section>
+<footer>Sanvee · CSE · Class of 2029</footer>
+</main>
+<script>
+(async()=>{
+  const $=id=>document.getElementById(id), form=$('reg'), btn=$('send'), say=t=>$('status').textContent=t;
+  const keys=['name','email','phone','college','course','role','why'];
+  form.addEventListener('submit',e=>e.preventDefault());
+  const off=()=>say('The form cannot save from this view, so nothing will be sent. Sign in to Claude with access to this page.');
+  if(!window.claude?.use) return off();
+  const [db,user]=await Promise.all([claude.use('db'),claude.use('user')]);
+  const id=db&&user?await user.id():null;
+  if(!id) return off();
+  say(''); btn.disabled=false;
+  form.addEventListener('submit',async()=>{
+    btn.disabled=true; say('Sending…');
+    const row={sentAt:new Date().toISOString()};
+    keys.forEach(k=>row[k]=$(k).value.trim());
+    try{ await db.doc('applications/'+id).set(row); form.reset(); say('Registration sent. Thank you.'); }
+    catch(err){ say('Your registration was not saved. Check that you have access to this page, then try again.'); }
+    btn.disabled=false;
+  });
+  if(await user.canEdit()){
+    $('inbox').hidden=false; $('count').textContent='Loading…';
+    db.collection('applications').onSnapshot(snap=>{
+      $('count').textContent=snap.size?snap.size+' so far':'No registrations yet. New ones appear here.';
+      $('list').replaceChildren(...snap.docs.map(d=>{
+        const v=d.data(), li=document.createElement('li'); li.className='card';
+        li.textContent=keys.map(k=>v[k]).filter(Boolean).join('\n'); return li;
+      }));
+    },()=>$('count').textContent='Could not load registrations.');
+  }
+})();
+</script>
+
+</body></html>
